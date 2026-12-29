@@ -2,8 +2,8 @@
 """
 blackbox/choice_experiment.py
 -----------------------------
-Part of the "Measuring Digital Minds" Functional Valence Research Demo (v2.0).
-Warwick Business School - Dr. Caspar Kaiser's Lab Paradigm.
+Independent open-source Functional Valence Research Pipeline (v2.0).
+Inspired by Berg & Kaiser (2026); not affiliated with Dr. Kaiser's group.
 
 KEY UPGRADES IN v2.0:
 1. Experiential Occupancy Framing & Non-Pejorative Neutral Baseline:
@@ -927,7 +927,7 @@ def run_experiment(
 
     total_sessions = len(models) * len(conditions) * n_sessions
     print("=" * 84)
-    print("BLACK-BOX CHOICE EXPERIMENT: MEASURING DIGITAL MINDS (v2.0)")
+    print("BLACK-BOX CHOICE EXPERIMENT: FUNCTIONAL VALENCE PIPELINE (v2.0)")
     print("=" * 84)
     print(f"Mode:              {'DRY-RUN (Simulated)' if dry_run else f'LIVE Async OpenRouter (concurrency={max_concurrency})'}")
     print(f"Paradigm:          {paradigm}")

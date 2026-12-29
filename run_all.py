@@ -2,8 +2,9 @@
 """
 run_all.py
 ----------
-Config-driven, cache-aware master pipeline runner for the "Measuring Digital Minds"
-Functional Valence Research Demo (v2.0).
+Config-driven, cache-aware master pipeline runner for the independent open-source
+Functional Valence Research Pipeline (v2.0), inspired by Berg & Kaiser (2026) and
+not affiliated with Dr. Kaiser's group.
 
 Stages:
   1. `tests`:    Unit & integration verification suite (`pytest tests/`)
@@ -91,7 +92,7 @@ def main():
     fig_dir = cfg["experiment"]["figures_dir"]
 
     print("*" * 84)
-    print(" MEASURING DIGITAL MINDS: FUNCTIONAL VALENCE PIPELINE (v2.0)")
+    print(" FUNCTIONAL VALENCE PIPELINE (v2.0) — INDEPENDENT OPEN-SOURCE")
     print(f" Mode:        {'DRY-RUN / OFFLINE' if args.dry_run else 'LIVE EXECUTION'}")
     print(f" Stages:      {', '.join(stages)}")
     print(f" Python:      {python_bin} (v{hw['python_version']})")

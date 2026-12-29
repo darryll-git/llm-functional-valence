@@ -4,11 +4,11 @@
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![CI](https://github.com/darryll-git/llm-functional-valence/actions/workflows/ci.yml/badge.svg)](https://github.com/darryll-git/llm-functional-valence/actions/workflows/ci.yml)
-[![Project](https://img.shields.io/badge/Warwick%20Business%20School-Measuring%20Digital%20Minds-purple.svg)](https://www.warwick.ac.uk)
+[![Project](https://img.shields.io/badge/Independent%20Open--Source%20Pipeline-Berg%20%26%20Kaiser%20%282026%29-purple.svg)](#references)
 
 A modular, resource-efficient, publication-ready research framework investigating **functional valence** in Large Language Models (LLMs) across complementary **black-box** (behavioral preference & BPE log-odds), **white-box** (zero-leakage linear probing & residual-norm-calibrated steering), and **causal bridge** (direct span-steered place preference) paradigms.
 
-> Prepared as a methodological demonstration for **Dr. Caspar Kaiser’s "Measuring Digital Minds" project** at **Warwick Business School (WBS)** and the Wellbeing Research Centre.
+> Independent open-source pipeline inspired by **Berg & Kaiser (2026)**, not affiliated with Dr. Kaiser’s group.
 
 ---
 

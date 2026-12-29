@@ -2,7 +2,7 @@
 tests/test_demo.py
 ------------------
 Comprehensive unit and integration test suite for the Valence Demo v2.0 repository.
-Warwick Business School - "Measuring Digital Minds" project.
+Independent open-source pipeline inspired by Berg & Kaiser (2026), not affiliated with Dr. Kaiser's group.
 
 Run via:
     pytest tests/ -v

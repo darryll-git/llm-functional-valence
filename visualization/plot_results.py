@@ -2,8 +2,8 @@
 """
 visualization/plot_results.py
 -----------------------------
-Part of the "Measuring Digital Minds" Functional Valence Research Demo (v2.0).
-Warwick Business School - Dr. Caspar Kaiser's Lab Paradigm.
+Independent open-source Functional Valence Research Pipeline (v2.0).
+Inspired by Berg & Kaiser (2026); not affiliated with Dr. Kaiser's group.
 
 KEY UPGRADES IN v2.0:
 1. 100% Empirical Artifact Rendering:
